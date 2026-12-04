@@ -4,3 +4,18 @@ __pycache__/
 *.pyc
 .venv/
 *.egg-info/
+
+# Sensitive data & secrets (SSOT Auto-Sync Baseline)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+credentials*.json
+.DS_Store
+CLAUDE.md
+AGENTS.md
